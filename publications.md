@@ -9,7 +9,7 @@ We address low-budget active learning, where a model should be trained on a smal
 
 We leverage entropic optimal transport, using the Sinkhorn divergence as the coreset selection criterion, which admits computationally efficient gradient evaluations. This opens the way to using gradient-based algorithms to rapidly compute solution candidates, further improved by a swap-based local search, with guarantees on the solution quality. 
 
-This work was presented at NeurIPS Workshop 2026, Geometric Distributional Deep Learning (GDDL): Bridging Optimal Transport, Learning and Structured Data.
+This work was presented at **NeurIPS Workshop 2026**, *Geometric Distributional Deep Learning (GDDL): Bridging Optimal Transport, Learning and Structured Data*.
 
 Workshop paper: [Sinkhorn Divergence for Low-Budget Active Learning](https://gddl-neurips-2026.github.io/papers/30.pdf)
 
