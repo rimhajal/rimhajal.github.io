@@ -4,9 +4,6 @@ title: Publications
 permalink: /publications/
 ---
 
-## Overview
-My PhD research mainly revolves around data-efficient machine learning through optimal transport and optimization algorithms, with a particular focus on active learning and coreset selection. 
-
 ## Low-Budget Active Learning Through Entropic Optimal Transport
 We address low-budget active learning, where a model should be trained on a small selection only called the coreset. The learning problem formalizes as a combinatorial optimization problem over the hypersimplex, which is provably challenging for existing integer optimization methods and convex relaxations, for complexity and geometry reasons.
 
