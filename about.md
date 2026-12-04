@@ -1,7 +1,7 @@
 ---
 layout: page
 title: About
-permalink: /about/
+permalink: /
 ---
 
 Hi, I'm **Rim Hajal**, a PhD student in **Optimization and Machine Learning** at **University Grenoble-Alpes**, working under the supervision of **Jérôme Malick** and **Mathieu Besançon**.
@@ -13,7 +13,7 @@ Hi, I'm **Rim Hajal**, a PhD student in **Optimization and Machine Learning** at
 </div>
 
 ## Research Interests
-Include: optimization methods for machine learning, particularly **optimal transport**, **combinatorial optimization**, and continuous optimization techniques for **data selection and representation learning**. 
+Include: optimization methods for machine learning, particularly **optimal transport** and **combinatorial optimization**. 
 
 My work focuses on developing theoretically grounded and computationally efficient algorithms for **active learning** and **coreset selection**.
 
