@@ -26,5 +26,5 @@ For loops 101, and how to import .csv file. Complex stuff.
 Undergraduate course covering descriptive statistics, probability theory, random variables, and statistical data analysis with R.
 
 ## Presentations
-
-- "NetSurvival.jl: A glimpse into relative survival analysis", JuliaCon, Eindhoven, 2024.
+- "Sinkhorn Divergence for Low-Budget Active Learning", NeurIPS Workshop 2026: *Geometric Distributional Deep Learning (GDDL)*, Paris, 2026.
+- "NetSurvival.jl: A glimpse into relative survival analysis", JuliaCon, Eindhoven, 2024. Same talk at Julia and Optimization Days, Toulouse, 2024.
