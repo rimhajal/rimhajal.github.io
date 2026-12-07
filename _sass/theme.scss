@@ -61,15 +61,17 @@ figcaption {
 
 header {
 	// background-size: cover;
-	padding: 120px 0;
+	padding: 40px 0;
 	color: #fff;
 	overflow: hidden;
 	h2 {
 		font-weight: normal;
 		margin-top: 5px;
+		@include fluidType(20px, 24px);
 	}
 	h1 {
 		margin: 0;
+		@include fluidType(30px, 38px);
 	}
 
 	.social {
