@@ -117,24 +117,21 @@ header h1 {
     }
 }
 
-// About page: round photo in the header, left of the name and logos
-$aboutGap: 40px;        // space between photo and name
-$headerInset: 24px;     // left padding of the header (name + logos)
-$containerMax: 820px;   // .container max-width
-$containerPad: 50px;    // .container side padding
+// About page: small round photo in the header, left of the name and logos
+$photoSize: 120px;      // diameter of the round photo
+$photoGap: 24px;        // space between photo and name
 
 header .header-left.has-photo {
   display: flex;
   align-items: center;
-  gap: $aboutGap;
+  gap: $photoGap;
 }
 
 .header-photo {
   display: block;
   flex: 0 0 auto;
-  width: unquote("min(216px, 30vw)");
-  aspect-ratio: 1 / 1;
-  height: auto;
+  width: $photoSize;
+  height: $photoSize;
   object-fit: cover;
   border-radius: 50%;
 }
@@ -151,23 +148,14 @@ header .header-left.has-photo {
   }
 }
 
-// Wide screens: the photo fills the left margin, from the header's inset up
-// to the gap before the text column (same size as before), max 30% of window
-@media (min-width: 1250px) {
-  .header-photo {
-    width: unquote("min(30vw, calc((100vw - #{$containerMax}) / 2 + #{$containerPad} - #{$headerInset} - #{$aboutGap}))");
-  }
-}
-
 @media (max-width: 540px) {
   header .header-left.has-photo {
-    flex-direction: column;
-    align-items: flex-start;
     gap: 16px;
     padding-top: 55px;  // clear the nav buttons
   }
 
   .header-photo {
-    width: 45vw;
+    width: 80px;
+    height: 80px;
   }
 }

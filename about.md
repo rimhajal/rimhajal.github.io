@@ -2,7 +2,7 @@
 layout: page
 title: About
 permalink: /
-header_image: /assets/images/rim.jpg
+header_image: /assets/images/rim-avatar.jpg
 ---
 
 <div class="about-text" markdown="1">
