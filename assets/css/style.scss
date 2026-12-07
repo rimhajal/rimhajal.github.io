@@ -117,10 +117,18 @@ header h1 {
     }
 }
 
+// About page: round photo + text
+$aboutGap: 40px;        // space between photo and text
+$headerInset: 24px;     // left padding of the header (name + logos)
+$containerMax: 820px;   // .container max-width
+$containerPad: 50px;    // .container side padding
+
 .about-container {
+  position: relative;
   display: flex;
   align-items: flex-start;
-  gap: 2.5rem;
+  gap: $aboutGap;
+  margin-top: 1.25rem;  // small space below the green header
 }
 
 .about-profile {
@@ -143,6 +151,24 @@ header h1 {
 
   > :first-child {
     margin-top: 0;
+  }
+}
+
+// Wide screens: the photo moves out into the left margin, lined up with the
+// name and logos in the header; the text keeps the normal centered column.
+@media (min-width: 1250px) {
+  .about-container {
+    display: block;
+  }
+
+  .about-profile {
+    position: absolute;
+    top: 0;
+    // distance from the text column's left edge back to the header's inset
+    left: calc(#{$headerInset} - ((100vw - #{$containerMax}) / 2 + #{$containerPad}));
+    // fill the margin up to the gap, but no more than 30% of the window
+    width: unquote("min(30vw, calc((100vw - #{$containerMax}) / 2 + #{$containerPad} - #{$headerInset} - #{$aboutGap}))");
+    max-width: none;
   }
 }
 
