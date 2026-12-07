@@ -117,68 +117,57 @@ header h1 {
     }
 }
 
-// About page: round photo + text
-$aboutGap: 40px;        // space between photo and text
+// About page: round photo in the header, left of the name and logos
+$aboutGap: 40px;        // space between photo and name
 $headerInset: 24px;     // left padding of the header (name + logos)
 $containerMax: 820px;   // .container max-width
 $containerPad: 50px;    // .container side padding
 
-.about-container {
-  position: relative;
+header .header-left.has-photo {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   gap: $aboutGap;
-  margin-top: 1.25rem;  // small space below the green header
 }
 
-.about-profile {
-  flex: 0 0 30%;
-  max-width: 30%;
-}
-
-.profile-image {
+.header-photo {
   display: block;
-  width: 100%;
+  flex: 0 0 auto;
+  width: unquote("min(216px, 30vw)");
   aspect-ratio: 1 / 1;
   height: auto;
   object-fit: cover;
   border-radius: 50%;
 }
 
-.about-text {
-  flex: 1;
+.header-info {
   min-width: 0;
+}
+
+.about-text {
+  margin-top: 1.25rem;  // small space below the green header
 
   > :first-child {
     margin-top: 0;
   }
 }
 
-// Wide screens: the photo moves out into the left margin, lined up with the
-// name and logos in the header; the text keeps the normal centered column.
+// Wide screens: the photo fills the left margin, from the header's inset up
+// to the gap before the text column (same size as before), max 30% of window
 @media (min-width: 1250px) {
-  .about-container {
-    display: block;
-  }
-
-  .about-profile {
-    position: absolute;
-    top: 0;
-    // distance from the text column's left edge back to the header's inset
-    left: calc(#{$headerInset} - ((100vw - #{$containerMax}) / 2 + #{$containerPad}));
-    // fill the margin up to the gap, but no more than 30% of the window
+  .header-photo {
     width: unquote("min(30vw, calc((100vw - #{$containerMax}) / 2 + #{$containerPad} - #{$headerInset} - #{$aboutGap}))");
-    max-width: none;
   }
 }
 
-@media (max-width: 700px) {
-  .about-container {
+@media (max-width: 540px) {
+  header .header-left.has-photo {
     flex-direction: column;
-    align-items: center;
+    align-items: flex-start;
+    gap: 16px;
+    padding-top: 55px;  // clear the nav buttons
   }
 
-  .about-profile {
-    max-width: 60%;
+  .header-photo {
+    width: 45vw;
   }
 }

@@ -2,14 +2,8 @@
 layout: page
 title: About
 permalink: /
+header_image: /assets/images/rim.jpg
 ---
-
-<div class="about-container">
-<div class="about-profile">
-  <img src="{{ '/assets/images/rim.jpg' | relative_url }}"
-       alt="Rim Hajal"
-       class="profile-image">
-</div>
 
 <div class="about-text" markdown="1">
 
@@ -31,5 +25,4 @@ Opinion essays, poetry, movies, a lot of clichés and Anthony Bourdain reference
 
 [Contact Page]({{ '/contact/' | relative_url }}) || [CV]({{ '/cv/' | relative_url }}) || [Publications]({{ '/publications/' | relative_url }}).
 
-</div>
 </div>

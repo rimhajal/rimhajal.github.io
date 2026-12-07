@@ -1,4 +1,8 @@
-<div class="header-left">
+<div class="header-left{% if page.header_image %} has-photo{% endif %}">
+	{%- if page.header_image -%}
+	<img src="{{ page.header_image | relative_url }}" alt="{{ site.texture.title }}" class="header-photo">
+	{%- endif -%}
+	<div class="header-info">
 	<h1>{{ site.texture.title }}</h1>
 	<h2>{{ site.texture.tagline }}</h2>
 	<ul class="social">
@@ -12,4 +16,5 @@
 			<a href="https://{{ site.texture.social_links.substack }}.substack.com" class="social-img-link"><li><img src="https://cdn.simpleicons.org/substack/ffffff" alt="Substack"></li></a>
 		{%- endif -%}
 	</ul>
+	</div>
 </div>
