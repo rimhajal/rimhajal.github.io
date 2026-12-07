@@ -74,6 +74,14 @@ header {
 		@include fluidType(24px, 30px);
 	}
 
+	.header-left {
+		padding: 0 24px;
+
+		@media screen and (max-width: $mobileWidth) {
+			padding: 0 15px;
+		}
+	}
+
 	.social {
 		overflow: hidden;
 		list-style-type: none;
