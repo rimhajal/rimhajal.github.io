@@ -61,24 +61,24 @@ figcaption {
 
 header {
 	// background-size: cover;
-	padding: 40px 0;
+	padding: 20px 0 10px;
 	color: #fff;
 	overflow: hidden;
 	h2 {
 		font-weight: normal;
-		margin-top: 5px;
-		@include fluidType(20px, 24px);
+		margin: 4px 0 8px;
+		@include fluidType(16px, 19px);
 	}
 	h1 {
 		margin: 0;
-		@include fluidType(30px, 38px);
+		@include fluidType(24px, 30px);
 	}
 
 	.social {
 		overflow: hidden;
 		list-style-type: none;
 		padding: 0;
-		margin-top: 0;
+		margin: 0;
 		li {
 			color: #fff;
 			float: left;
@@ -86,16 +86,16 @@ header {
 				&:first-child::before {
 					margin-left: 0;
 				}
-				@include fluidType(26px, 34px);
+				@include fluidType(22px, 26px);
 				transition: color .3s;
 				&:hover {
 					color: $gray;
 				}
 			}
 			img {
-				width: 26px;
-				height: 26px;
-				margin: 4px 8px 0 8px;
+				width: 20px;
+				height: 20px;
+				margin: 4px 6px 0 6px;
 				vertical-align: top;
 				transition: opacity .3s;
 				&:hover {
